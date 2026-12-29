@@ -26,8 +26,12 @@ python plot_md_analysis.py
 Use code with caution.
 
 📊 Sample Output
-<img width="6600" height="4200" alt="RMSF" src="https://github.com/user-attachments/assets/936eafe3-7fb3-4d61-bc65-fdbdc9d3b0c9" />
-<img width="724" height="520" alt="RMSD" src="https://github.com/user-attachments/assets/09a2b33d-6fcf-422f-8825-98fab8871be1" />
+#### 1. Backbone RMSD Comparison
+![Backbone RMSD Comparison](RMSD_Comparison.png)
+
+#### 2. Residue-wise RMSF Profile
+![Residue-wise RMSF Profile](RMSF_Comparison.png)
+
 
 🔒 Data Privacy Note
 To maintain strict confidentiality for ongoing research collaborations and client projects, only generic post-processing scripts and public benchmark examples are hosted in this repository.
